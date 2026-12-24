@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "itzomaworktime",
+  "name": "Get to Work",
+  "version": "1.0.0",
+  "author": "Y14C",
+  "description": "Lets you slack for a while, then flashes the whole screen until you get to work",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Get to Work",
+    "description": "Countdown to a full-screen get-to-work flash",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "left"
+  }
+}
