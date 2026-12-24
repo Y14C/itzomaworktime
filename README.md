@@ -1,5 +1,15 @@
 # itzomaworktime
 
+![This plugin does not watch you. No monitoring, no tracking, no analytics. The self-control must come from you.](assets/disclaimer.svg)
+
+> [!IMPORTANT]
+> **It trusts you.** This plugin does not check if you really work. It does not monitor your screen, your apps or your
+> activity. It has no tracking and no analytics. It only knows which button you clicked, and if the screen is locked,
+> the screensaver is on or the computer sleeps.
+>
+> Thus you must be honest with yourself. If you click "I am already working", then work. The plugin gives you the push.
+> The self-control must come from you.
+
 A bar plugin for [Omarchy](https://omarchy.org) that stops you from wasting time.
 
 You get 15 minutes to relax. Then the full screen flashes and a loud voice or alarm tells you to go to work.
@@ -31,19 +41,10 @@ One full hour of work sets everything back to the start.
 
 The timer pauses when the screen is locked, when the screensaver is on, and when the computer sleeps.
 
-## It trusts you
-
-This plugin does not check if you really work. It does not monitor your screen, your apps or your activity. It has no
-tracking and no analytics. It only knows which button you clicked, and if the screen is locked, the screensaver is on
-or the computer sleeps.
-
-Thus you must be honest with yourself. If you click "I am already working", then work. The plugin gives you the push.
-The self-control must come from you.
-
 ## Examples
 
-**You scroll and ignore it.**
-You sign in at 9:00. The screen flashes at 9:15. You continue to scroll. It flashes again after 10 minutes, and then
+**You doomscroll and ignore it.**
+You sign in at 9:00. The screen flashes at 9:15. You continue to doomscroll. It flashes again after 10 minutes, and then
 after 5 minutes.
 
 **You ask for more time.**

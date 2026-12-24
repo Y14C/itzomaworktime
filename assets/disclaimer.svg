@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="1000" height="200" role="img" aria-labelledby="t d">
+  <title id="t">This plugin trusts you</title>
+  <desc id="d">This plugin does not watch you. No monitoring, no tracking, no analytics. You clicked working? Then work. The plugin gives you the push. The self-control must come from you.</desc>
+  <style>
+    text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;text-anchor:middle}
+    .big{font-size:34px;font-weight:700;fill:#00d42a} .small{font-size:22px;fill:#fff}
+    .feed{animation:feed 16s ease-in-out infinite} .thumb{animation:thumb 16s ease-in-out infinite}
+    @keyframes feed{0%,20%{transform:translateY(0px)}25%,45%{transform:translateY(-200px)}50%,70%{transform:translateY(-400px)}75%,95%{transform:translateY(-600px)}100%{transform:translateY(-800px)}}
+    @keyframes thumb{0%,20%{transform:translateY(0px)}25%,45%{transform:translateY(42.6667px)}50%,70%{transform:translateY(85.3333px)}75%,95%{transform:translateY(128px)}100%{transform:translateY(0px)}}
+    @media (prefers-reduced-motion:reduce){.feed,.thumb{animation:none}}
+  </style>
+  <clipPath id="c"><rect width="1000" height="200" rx="14"/></clipPath>
+  <g clip-path="url(#c)">
+    <rect width="1000" height="200" fill="#000"/>
+    <g class="feed">
+    <text class="big" x="485" y="98">THIS PLUGIN DOES NOT WATCH YOU</text><text class="small" x="485" y="138">It does not check if you really work.</text>
+    <text class="big" x="485" y="298">NO MONITORING. NO TRACKING. NO ANALYTICS.</text><text class="small" x="485" y="338">It only knows which button you clicked.</text>
+    <text class="big" x="485" y="498">YOU CLICKED “WORKING”? THEN WORK.</text><text class="small" x="485" y="538">Be honest with yourself.</text>
+    <text class="big" x="485" y="698">THE PLUGIN GIVES YOU THE PUSH</text><text class="small" x="485" y="738">The self-control must come from you.</text>
+    <text class="big" x="485" y="898">THIS PLUGIN DOES NOT WATCH YOU</text><text class="small" x="485" y="938">It does not check if you really work.</text>
+    </g>
+    <rect x="976" y="16" width="8" height="168" rx="4" fill="#222"/>
+    <rect class="thumb" x="976" y="16" width="8" height="40" rx="4" fill="#00d42a"/>
+  </g>
+</svg>
